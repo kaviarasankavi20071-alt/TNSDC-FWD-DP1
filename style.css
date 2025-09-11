@@ -1,0 +1,195 @@
+:root {
+
+  --bg: #0b0f14;
+
+  --card: #121821;
+
+  --text: #e6edf3;
+
+  --muted: #9fb0c0;
+
+  --accent: #47a3ff;
+
+  --accent-2: #7c4dff;
+
+  --border: #223043;
+
+  --shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: system-ui, sans-serif;
+
+  background: radial-gradient(1200px 600px at 20% -10%, #132033 0%, transparent 60%), var(--bg);
+
+  color: var(--text);
+
+  display: grid;
+
+  place-items: center;
+
+  min-height: 100vh;
+
+  padding: 24px;
+
+}
+
+.card {
+
+  max-width: 860px;
+
+  width: 100%;
+
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 16px;
+
+  box-shadow: var(--shadow);
+
+}
+
+header {
+
+  padding: 28px;
+
+}
+
+.title {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+}
+
+.avatar {
+
+  width: 64px;
+
+  height: 64px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  color: white;
+
+}
+
+.actions {
+
+  margin-top: 14px;
+
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+}
+
+.btn {
+
+  padding: 10px 14px;
+
+  background: #0f1520;
+
+  border: 1px solid var(--border);
+
+  border-radius: 10px;
+
+  color: var(--text);
+
+  text-decoration: none;
+
+}
+
+.content {
+
+  display: grid;
+
+  grid-template-columns: 1.2fr 1fr;
+
+  gap: 24px;
+
+  padding: 24px 28px;
+
+}
+
+section {
+
+  background: rgba(255,255,255,0.02);
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  padding: 18px;
+
+}
+
+footer {
+
+  border-top: 1px solid var(--border);
+
+  padding: 14px 28px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  font-size: 13px;
+
+  color: var(--muted);
+
+}
+
+.toggle {
+
+  background: transparent;
+
+  border: 1px solid var(--border);
+
+  padding: 8px 12px;
+
+  border-radius: 10px;
+
+  color: var(--text);
+
+  cursor: pointer;
+
+}
+
+.light {
+
+  --bg: #f7f9fc;
+
+  --card: #ffffff;
+
+  --text: #0b1220;
+
+  --muted: #5b6a79;
+
+  --accent: #0067ff;
+
+  --accent-2: #5b2cff;
+
+  --border: #e6eef8;
+
+}
